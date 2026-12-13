@@ -395,22 +395,25 @@
     .why-grid {
       display: grid; grid-template-columns: repeat(3, 1fr);
       gap: 1px; background: var(--rule);
-      border: 1px solid var(--rule); margin-top: 60px;
+      border: 1px solid var(--rule); margin-top: 40px;
     }
     .why-card {
       background: var(--panel); padding: 36px 30px;
-      transition: background 0.2s;
+      transition: background 0.2s, border-top 0.2s;
+      border-top: 2px solid transparent;
+      position: relative;
     }
-    .why-card:hover { background: var(--edge); }
+    .why-card:hover { background: var(--edge); border-top-color: var(--gold); }
 
     .why-num {
       font-family: 'Playfair Display', serif;
-      font-size: 2rem; color: rgba(200,153,42,0.2);
-      font-weight: 600; margin-bottom: 20px; line-height: 1;
+      font-size: 1.6rem; color: rgba(200,153,42,0.18);
+      font-weight: 600; margin-bottom: 16px; line-height: 1;
     }
     .why-card h3 {
-      font-size: 15px; font-weight: 600;
-      color: var(--white); margin-bottom: 12px;
+      font-size: 14.5px; font-weight: 600;
+      color: var(--white); margin-bottom: 11px;
+      letter-spacing: 0.01em;
     }
     .why-card p {
       font-size: 13.5px; color: var(--muted);
@@ -814,33 +817,33 @@
 <section class="why" id="why">
   <div class="sec-label">Why Partner With Us</div>
   <h2 class="sec-title">The case for Ikona</h2>
-  <p class="sec-sub">We are building an integrated healthcare ecosystem. Every company in our group strengthens the others — and strengthens your engagement.</p>
+  <p class="sec-sub" style="margin-bottom:0;">We are building an integrated healthcare ecosystem. Every company in our group strengthens the others — and strengthens your position.</p>
 
   <div class="why-grid">
     <div class="why-card">
       <div class="why-num">01</div>
-      <h3>African Market Focus</h3>
-      <p>Every product is designed for the African context — mobile-first, offline-capable, priced in local currency, and built around how health systems here actually work.</p>
+      <h3>Deep Market Insight</h3>
+      <p>Our products are designed around how health systems in emerging markets actually operate — mobile-first, resilient in low-connectivity environments, and built to fit local clinical workflows.</p>
     </div>
     <div class="why-card">
       <div class="why-num">02</div>
       <h3>Integrated Ecosystem</h3>
-      <p>Our companies share users, data needs, and infrastructure. A health professional trained on Ikona Health manages their practice on CareDesk and trains students on Praxxt.</p>
+      <p>Each product strengthens the others. A clinician trained on Ikona Health manages their practice on CareDesk and supervises students on Praxxt — one ecosystem, shared users.</p>
     </div>
     <div class="why-card">
       <div class="why-num">03</div>
-      <h3>Scalable Model</h3>
-      <p>SaaS-based products with recurring revenue, subscription pricing, and institutional contracts position the group for continental scale beyond Ghana.</p>
+      <h3>Scalable Revenue Model</h3>
+      <p>SaaS-based products with subscription pricing and institutional contracts. Designed for continental scale — adaptable to any market, with infrastructure built to grow globally.</p>
     </div>
     <div class="why-card">
       <div class="why-num">04</div>
       <h3>Proven Demand</h3>
-      <p>Each product addresses a gap the market has demonstrated: clinics struggling with paper records, students losing logbooks, professionals lacking accredited CPD options.</p>
+      <p>Each product addresses a gap the market has clearly demonstrated: clinics burdened by paper records, students losing logbooks, professionals lacking accredited CPD pathways.</p>
     </div>
     <div class="why-card">
       <div class="why-num">05</div>
       <h3>Clinician-Led</h3>
-      <p>Our products are built by and for health professionals. Clinical credibility drives trust, adoption, and the quality of what we build — this is not generic SaaS applied to health.</p>
+      <p>Built by practicing health professionals, not generalist developers. Clinical credibility is embedded in our design process — producing tools that earn the trust of medical communities.</p>
     </div>
     <div class="why-card">
       <div class="why-num">06</div>
